@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> sabores que nutren </title>
+
+<style>
+
+body{
+font-family:Arial,sans-serif;
+margin:0;
+background:#f5f8f2;
+}
+
+header{
+    background:white;
+    padding:0;
+    text-align:center;
+}
+
+.logo{
+    width:100%;
+    max-width:100%;
+    display:block;
+    margin:0;
+}
+
+nav{
+    background:#2E7D32;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-weight:bold;
+}
+
+section{
+padding:30px;
+}
+
+.tarjeta{
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-radius:10px;
+box-shadow:0 3px 8px rgba(0,0,0,.2);
+}
+
+.buscador{
+    text-align:center;
+    padding:20px;
+}
+
+#buscar{
+    width:90%;
+    padding:12px;
+    font-size:18px;
+    border:2px solid #4CAF50;
+    border-radius:30px;
+}
+
+h2{
+color:#2E7D32;
+}
+
+a{
+color:#1565C0;
+}
+
+footer{
+background:#2E7D32;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <img src="logo.jpg" class="logo">
+
+</header>
+
+<nav>
+
+<a href="#desayuno">Desayuno</a>
+
+<a href="#almuerzo">Almuerzo</a>
+
+<a href="#cena">Cena</a>
+
+</nav>
+
+<div class="buscador">
+    <input type="text" id="buscar" placeholder="🔍 Buscar recetas..." onkeyup="buscarRecetas()">
+</div>
+
+<section id="desayuno">
+
+<h2>🥣  Desayunos Saludables</h2>
+
+<div class="tarjeta">
+
+<p>Receta saludable para empezar el día.</p>
+
+<h3>Avena con frutas</h3>
+
+<p><b>Video de YouTube:</b></p>
+
+<a href="https://youtu.be/L1zhfB8YKe4?si=xclGUA0eLLAe5uGG" >Ver receta</a>
+
+<h3>Maneras de hacer Quinua</h3>
+
+<p><b>Video de YouTube:</b></p>
+
+<a href="https://youtu.be/p-eSQThiLtI?si=FpMQf0vgIoi_PoZc">Ver receta</a>
+
+<h3>tamal de pollo y jugo de papaya</h3>
+
+<p><b>Video de YouTube:</b></p>
+
+<a href="https://youtu.be/Nhu6xxNm4G0?si=jTAoOiKvJvkJk0ej">Ver receta</a>
+
+<p>jugo de papaya</p>
+
+<a href="https://youtu.be/ot7nhVPBsaQ?si=kTHtGPqat0_AxtvF">Ver receta</a>
+
+</div>
+
+</section>
+
+<section id="almuerzo">
+
+<h2>🍽️ Almuerzos Saludables</h2>
+
+<div class="tarjeta">
+
+<p>Receta equilibrada.</p>
+
+<h3>Estofado de pollo con verduras</h3>
+
+<p><b>Video de YouTube:</b></p>
+
+<a href="https://youtu.be/9pPaljaDs68?si=BxnF5c4a49Pf1NV-">Ver receta</a>
+
+<h3>juane de Quinua</h3>
+
+<p><b>Video de YouTube:</b></p>
+
+<a href="https://youtu.be/pVFiRhvZuJk?si=Et-_WtHQo32SHZuf">Ver receta</a>
+
+<h3>saltado de vainitas con pollo</h3>
+
+<p><b>Video de YouTube:</b></p>
+
+<a href="https://youtu.be/k4wDX5O7Qg0?si=b8Us7pBttEkNHIvm">Ver receta</a>
+
+</div>
+
+</section>
+
+<section id="cena">
+
+<h2>🍲  Cenas Saludables</h2>
+
+<div class="tarjeta">
+
+<p>Ideal para una cena ligera.</p>
+
+<h3>Sopa de pollo con verduras</h3>
+
+<p><b>Video de YouTube:</b></p>
+
+<a href="https://youtu.be/QQcBnT3bPd8?si=Vm9UHkY9c2ngt3MA">Ver receta</a>
+
+<h3>chupe de cangrejos</h3>
+
+<p><b>Video de YouTube:</b></p>
+
+<a href="https://youtu.be/-0WtOhlKUcc?si=5CnwkZDpCtboFhgf">Ver receta</a>
+
+<h3>Pizza fit(alternativa saludable) </h3>
+
+<p><b>Video de YouTube:</b></p>
+
+<a hrf="https://youtube.com/shorts/8Nz2ba8mbtA?si=PmL8JvZO9FUxgTEJ">ver receta</a>
+
+</div>
+
+</section>
+
+<section id="postres">
+
+<h2>🍴 postres Saludables</h2>
+
+<div class="tarjeta">
+
+<h3>Quinua (estilo arroz con leche)</h3>
+
+<p><b>Video de YouTube:</b></p>
+
+<a href="https://youtu.be/zZGxXy_zj_I?si=uLo7y2yY5Vwo4DXT">Ver receta</a>
+
+<h3>Nuevo postre de Manzana</h3>
+
+<p><b>Video de YouTube:</b></p>
+
+<a href="https://youtu.be/1EgWdVUDpAQ?si=XSwh5DS_BsNAGLEN">Ver receta</a>
+
+<h3>Budín de avena y leche</h3>
+
+<p><b>Video de YouTube:</b></p>
+
+<a href="https://youtu.be/Y_lhu_dAe98?si=iZczvNzMgRyrYUz1">Ver receta</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Sabores que Nutren_PROA</p>
+
+</footer>
+
+<script>
+const buscar = document.getElementById("buscar");
+
+buscar.addEventListener("keyup", function () {
+    let texto = buscar.value.toLowerCase();
+    let tarjetas = document.querySelectorAll(".tarjeta");
+
+    tarjetas.forEach(function(tarjeta) {
+        if (tarjeta.innerText.toLowerCase().includes(texto)) {
+            tarjeta.style.display = "block";
+        } else {
+            tarjeta.style.display = "none";
+        }
+    });
+});
+</script>
+
+</body>
+</html>
